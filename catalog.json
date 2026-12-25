@@ -1,0 +1,29 @@
+{
+  "userId": 16773,
+  "videos": [
+    {
+      "id": "gpt-video",
+      "title": "GPT6.3做视频，实在太省心了！",
+      "date": "2026-12-23",
+      "duration": 172,
+      "vcode": "45d67c9f3b80b086",
+      "cover": "cover-gpt-video.jpg"
+    },
+    {
+      "id": "gpt-start",
+      "title": "GPT安装到使用教程极速版",
+      "date": "2026-12-17",
+      "duration": 114,
+      "vcode": "94ace592745339e0",
+      "cover": "cover-gpt-start.jpg"
+    },
+    {
+      "id": "gpt-subscribe",
+      "title": "国内卡订阅GPT6.3",
+      "date": "2026-12-14",
+      "duration": 150,
+      "vcode": "842ab69569dcbaa7",
+      "cover": "cover-gpt-subscribe.jpg"
+    }
+  ]
+}
